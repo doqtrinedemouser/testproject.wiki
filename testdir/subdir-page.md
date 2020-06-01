@@ -6,4 +6,4 @@ Test text
 
 This page is in a subdir
 
-Edited from git!
+Edited from git one more time!
